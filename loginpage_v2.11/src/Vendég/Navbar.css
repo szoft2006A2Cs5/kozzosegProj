@@ -1,0 +1,180 @@
+/* --- ALAP NAVBAR (Fixálás a tetejére) --- */
+.lp-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px); /* Kicsit homályosítja a mögötte lévő dolgokat */
+  border-bottom: 1px solid #e2e8f0;
+  height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+/* --- LOGÓ RÉSZ --- */
+.lp-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.logo-icon {
+  font-size: 24px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+/* --- JOBB OLDALI SZEKCIÓ --- */
+.lp-right-section {
+  display: flex;
+  align-items: center;
+  gap: 30px; /* Távolság a linkek és a gombok között */
+}
+
+/* --- LINKEK ÉS VENDÉG PLECSNI --- */
+.lp-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.lp-nav-links span {
+  font-size: 15px;
+  font-weight: 600;
+  color: #475569;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.lp-nav-links span:hover {
+  color: #0052cc;
+}
+
+/* A Vendég felirat */
+.guest-badge {
+  margin-left: 10px;
+  background-color: #f1f5f9;
+  color: #64748b !important; /* Felülírja a hover színt */
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 13px !important;
+  border: 1px dashed #cbd5e1;
+  cursor: default !important;
+}
+
+/* --- GOMBOK KONTÉNERE --- */
+.lp-auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* --- ANIMÁLT VENDÉG GOMBOK MÁGIÁJA --- */
+.animated-auth-btn {
+  display: flex;
+  align-items: center;
+  height: 42px;
+  width: 42px; /* Alapból csak egy kis karika */
+  border-radius: 21px; /* Tökéletes kör */
+  border: none;
+  cursor: pointer;
+  overflow: hidden; /* Eltünteti a szöveget, ami kilógna */
+  padding: 0;
+  
+  /* AZ ANIMÁCIÓ LELKE: A szélesség változik vajpuhán */
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s, border-color 0.3s;
+}
+
+/* Bejelentkezés színei (Világos) */
+.login-btn {
+  background-color: transparent;
+  border: 2px solid #0052cc;
+  color: #0052cc;
+}
+.login-btn:hover {
+  background-color: #eff6ff;
+}
+
+/* Regisztráció színei (Sötét) */
+.register-btn {
+  background-color: #0052cc;
+  border: 2px solid #0052cc;
+  color: white;
+}
+.register-btn:hover {
+  background-color: #003d99;
+  border-color: #003d99;
+}
+
+/* Az ikon tartója (mindig 42px széles, hogy középen maradjon) */
+.btn-icon {
+  min-width: 38px; /* Kisebb, mint a gomb, a border miatt */
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* A szöveg, ami alapból láthatatlan */
+.btn-text {
+  font-weight: 700;
+  font-size: 14px;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(-10px); /* Kicsit balról úszik be */
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* --- A HOVER EFEKTUS: Itt történik a csoda! --- */
+/* Bejelentkezés kinyílása */
+.animated-auth-btn.login-btn:hover {
+  width: 160px; /* Széttolódik! */
+}
+/* Regisztráció kinyílása (rövidebb szó) */
+.animated-auth-btn.register-btn:hover {
+  width: 150px; 
+}
+
+/* Amikor kinyílik, a szöveg megjelenik */
+.animated-auth-btn:hover .btn-text {
+  opacity: 1;
+  transform: translateX(0);
+  padding-right: 20px; /* Ne tapadjon rá a jobb szélre */
+}
+
+
+/* --- BEJELENTKEZETT GOMBOK (Ha véletlen valaki be van lépve a főoldalon) --- */
+.auth-btn-logged {
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.auth-profile {
+  background: white;
+  border: 1px solid #e2e8f0;
+  color: #475569;
+}
+.auth-profile:hover {
+  background: #f1f5f9;
+}
+
+.auth-logout {
+  background: #ef4444;
+  color: white;
+}
+.auth-logout:hover {
+  background: #dc2626;
+}

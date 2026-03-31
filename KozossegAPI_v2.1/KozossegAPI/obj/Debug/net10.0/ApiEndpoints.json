@@ -1,0 +1,229 @@
+[
+  {
+    "ContainingType": "KozossegAPI.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loginData",
+        "Type": "KozossegAPI.Controllers.LoginDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.CegController",
+    "Method": "Get",
+    "RelativePath": "api/Ceg",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.CegController",
+    "Method": "RegisterCeg",
+    "RelativePath": "api/Ceg",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ceg",
+        "Type": "KozossegAPI.Model.Ceg",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.CegController",
+    "Method": "GetWithDetails",
+    "RelativePath": "api/Ceg/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.DiakController",
+    "Method": "Get",
+    "RelativePath": "api/Diak",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.DiakController",
+    "Method": "Post",
+    "RelativePath": "api/Diak",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "diak",
+        "Type": "KozossegAPI.Model.Diak",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.DiakController",
+    "Method": "GetById",
+    "RelativePath": "api/Diak/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.DiakController",
+    "Method": "Put",
+    "RelativePath": "api/Diak/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "diak",
+        "Type": "KozossegAPI.Model.Diak",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.JelentkezesController",
+    "Method": "Post",
+    "RelativePath": "api/Jelentkezes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "jel",
+        "Type": "KozossegAPI.Model.Jelentkezes",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.JelentkezesController",
+    "Method": "GetByDiak",
+    "RelativePath": "api/Jelentkezes/diak/{diakId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "diakId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.JelentkezesController",
+    "Method": "GetByMunka",
+    "RelativePath": "api/Jelentkezes/munka/{munkaId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "munkaId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.MunkaController",
+    "Method": "Get",
+    "RelativePath": "api/Munka",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.MunkaController",
+    "Method": "Post",
+    "RelativePath": "api/Munka",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "munka",
+        "Type": "KozossegAPI.Model.Munka",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.MunkaController",
+    "Method": "GetById",
+    "RelativePath": "api/Munka/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KozossegAPI.Controllers.MunkaController",
+    "Method": "Delete",
+    "RelativePath": "api/Munka/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

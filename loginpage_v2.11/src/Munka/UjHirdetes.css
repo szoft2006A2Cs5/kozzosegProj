@@ -1,0 +1,87 @@
+/* =========================================
+   ÚJ HIRDETÉS CSS (TISZTA, ANIMÁLT)
+========================================= */
+
+/* A fő doboz, ami középre igazít és nem rontja el a görgetést */
+.uj-hirdetes-wrapper {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 40px 20px 80px 20px;
+}
+
+/* --- KÜLÖN BEÚSZÓ ANIMÁCIÓK CSAK ENNEK AZ OLDALNAK --- */
+@keyframes slideUpFadeUj {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.uj-anim-1 {
+  opacity: 0;
+  animation: slideUpFadeUj 0.6s ease-out forwards 0.1s;
+}
+
+.uj-anim-2 {
+  opacity: 0;
+  animation: slideUpFadeUj 0.6s ease-out forwards 0.3s; /* Késleltetjük, hogy a fejléc után jöjjön */
+}
+
+/* --- Vissza gomb --- */
+.back-btn {
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #64748b;
+  transition: all 0.2s;
+  height: fit-content;
+}
+
+.back-btn:hover {
+  background: #f8fafc;
+  color: #1e293b;
+  transform: translateX(-3px); /* Kicsit balra mozdul hoverre */
+}
+
+/* --- Rádiógombok konténere --- */
+.radio-group-container {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+/* --- Egyedi Kártyás Rádiógomb --- */
+.radio-card {
+  flex: 1;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #64748b;
+  transition: all 0.2s;
+  background: white;
+}
+
+.radio-card input {
+  display: none; /* Eltüntetjük a csúnya gyári karikát */
+}
+
+.radio-card:hover {
+  border-color: #cbd5e1;
+  background-color: #f8fafc;
+  transform: translateY(-2px);
+}
+
+.radio-card.selected {
+  border-color: #2563eb;
+  background-color: #eff6ff;
+  color: #2563eb;
+  box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.1);
+}

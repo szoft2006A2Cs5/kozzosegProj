@@ -1,0 +1,112 @@
+/* =========================================
+   STUDENT DASHBOARD CSS (TISZTA VERZIÓ)
+========================================= */
+
+/* --- ALAP BEÁLLÍTÁSOK --- */
+.dashboard-container {
+  display: flex;
+  height: calc(100vh - 75px); /* JAVÍTVA: Pontosan a Navbar alatti maradék helyet tölti ki! */
+  margin-top: 0 !important; /* JAVÍTVA: Eltünteti a felesleges 75px fehér űrt! */
+  background-color: #f8fafc;
+  font-family: 'Inter', sans-serif;
+  color: #1e293b;
+  overflow: hidden;
+}
+
+/* --- BAL OLDALSÁV (SIDEBAR) --- */
+.sidebar {
+  width: 280px;
+  min-width: 280px;
+  background-color: #ffffff;
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 24px;
+  height: 100%;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.user-info h3 { margin: 0; font-size: 16px; font-weight: 700; color: #0f172a; }
+.user-info p { margin: 4px 0 0; font-size: 13px; color: #64748b; }
+
+.sidebar-nav { display: flex; flex-direction: column; gap: 8px; flex: 1; }
+
+.nav-item {
+  display: flex; align-items: center; padding: 12px 16px;
+  text-decoration: none; color: #64748b; font-weight: 600;
+  font-size: 15px; border-radius: 12px; transition: all 0.2s ease;
+}
+
+.nav-item:hover { background-color: #f1f5f9; color: #1d4ed8; }
+.nav-item.active { background-color: #eff6ff; color: #1d4ed8; }
+
+.sidebar-bottom { margin-top: auto; border-top: 1px solid #f1f5f9; padding-top: 20px; }
+.logout-btn:hover { background-color: #fee2e2 !important; border-radius: 12px; }
+
+/* --- FŐ TARTALOM (MAIN) --- */
+.dashboard-main {
+  flex: 1; padding: 40px 50px; overflow-y: auto;
+}
+
+/* --- KÁRTYÁK ÉS STATISZTIKA --- */
+.stats-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+.content-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+
+/* A kártya felel a HOVER-ért (NINCS !important, és lágy a transition) */
+.stat-card, .table-card {
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.02); /* Alap árnyék */
+}
+
+.stat-card:hover, .table-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.table-card { border: 1px solid #e2e8f0; }
+.table-card button:hover { background-color: #eff6ff !important; border-color: #1d4ed8 !important; }
+
+/* Reszponzivitás */
+@media (max-width: 1024px) { .dashboard-main { padding: 30px; } }
+@media (max-width: 768px) {
+  .dashboard-container { flex-direction: column; }
+  .sidebar { width: 100%; height: auto; border-right: none; border-bottom: 1px solid #e2e8f0; padding: 20px; }
+  .sidebar-nav { flex-direction: row; overflow-x: auto; padding-bottom: 10px; }
+  .nav-item { white-space: nowrap; }
+}
+
+/* =========================================
+   ANIMÁCIÓK (DUPLA KONTÉNERREL)
+========================================= */
+
+@keyframes slideUpFadeDash {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* JAVÍTVA: student-sidebar helyett simán a main-header kapja az alap animációt */
+.main-header { opacity: 0; animation: slideUpFadeDash 0.6s ease-out forwards 0.2s; }
+
+/* AZ ÚJ KÜLSŐ WRAPPER AZ ANIMÁCIÓHOZ */
+.dash-anim-wrapper {
+  opacity: 0;
+  animation: slideUpFadeDash 0.6s ease-out forwards;
+  height: 100%;
+}
+
+/* Lépcsőzetes késleltetések a wrapperekre (Nagyobb élményért) */
+/* Az oldalsáv (sidebar) azonnal indul: */
+.dashboard-container > .dash-anim-wrapper { animation-delay: 0.1s; } 
+
+/* A statisztika kártya indul utána: */
+.stats-grid > .dash-anim-wrapper:nth-child(1) { animation-delay: 0.3s; }
+
+/* A nagy táblázat indul utoljára: */
+.content-grid > .dash-anim-wrapper:nth-child(1) { animation-delay: 0.5s; }

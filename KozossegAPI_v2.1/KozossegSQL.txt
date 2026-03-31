@@ -1,0 +1,67 @@
+-- Táblák létrehozása
+DROP DATABASE IF EXISTS kozossegDb;
+CREATE DATABASE kozossegDb CHARACTER SET utf8mb4 COLLATE utf8mb4_hungarian_ci;
+USE kozossegDb;
+
+-- Cég
+CREATE TABLE Ceg (
+    ceg_id INT AUTO_INCREMENT PRIMARY KEY,
+    cegnev VARCHAR(100) NOT NULL,
+    ceg_email VARCHAR(100) NOT NULL,
+    cim VARCHAR(255) NOT NULL,
+    adoszam VARCHAR(20) NOT NULL,
+    jelszo VARCHAR(255) NOT NULL,
+    telefonszam VARCHAR(20) NOT NULL UNIQUE,
+    is_active TINYINT(1) NOT NULL DEFAULT 0,
+    verification_token VARCHAR(255) NULL
+
+);
+
+-- Munka
+CREATE TABLE Munka (
+    munka_id INT AUTO_INCREMENT PRIMARY KEY,
+    ceg_id INT NOT NULL,
+    munka_nev VARCHAR(50) NOT NULL,
+    cim VARCHAR(150) NOT NULL,
+    idopont DATETIME NOT NULL,
+    oraszam INT NOT NULL,
+    letszam INT NOT NULL,
+    leiras TEXT NOT NULL,
+    kategoria VARCHAR(30) NOT NULL,
+    statusz VARCHAR(50) NOT NULL DEFAULT 'Aktív',
+    FOREIGN KEY (ceg_id) REFERENCES Ceg(ceg_id) ON DELETE CASCADE
+);
+
+-- Diák
+CREATE TABLE Diak (
+    diak_id INT AUTO_INCREMENT PRIMARY KEY,
+    nev VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    jelszo VARCHAR(255) NOT NULL,
+    telefonszam VARCHAR(20) NOT NULL UNIQUE,
+    iskola VARCHAR(100) NOT NULL,
+    igazolas_pdf VARCHAR(255), 
+    ledolgozott_ora INT NOT NULL DEFAULT 0,
+    is_active TINYINT(1) NOT NULL DEFAULT 0,
+    verification_token VARCHAR(255) NULL
+);
+
+-- Dokumentum
+CREATE TABLE Dokumentum (
+    doku_id INT AUTO_INCREMENT PRIMARY KEY,
+    ceg_id INT NOT NULL,
+    pdf_link VARCHAR(255) NOT NULL,
+    alairas_datuma DATE NOT NULL,
+    FOREIGN KEY (ceg_id) REFERENCES Ceg(ceg_id) ON DELETE CASCADE
+);
+
+-- Jelentkezés
+CREATE TABLE Jelentkezes (
+    munka_id INT NOT NULL,
+    diak_id INT NOT NULL,
+    jelentkezes_ideje TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL,
+    munka_statusz VARCHAR(20) NOT NULL,
+    PRIMARY KEY (munka_id, diak_id),
+    FOREIGN KEY (munka_id) REFERENCES Munka(munka_id) ON DELETE CASCADE,
+    FOREIGN KEY (diak_id) REFERENCES Diak(diak_id) ON DELETE CASCADE
+);

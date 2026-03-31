@@ -1,0 +1,122 @@
+/* NavbarCompany.css */
+
+.company-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  padding: 15px 40px;
+  background-color: white;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+  
+  /* --- VISSZA A BETONBIZTOS FIXED-RE --- */
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-sizing: border-box; 
+}
+
+.dashboard-container {
+  margin-top: 75px; /* Ez pontosan akkora helyet hagy, amekkora a Navbar! */
+  /* a többi eddigi stílusod... */
+}
+
+/* Logo rész */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.logo-icon {
+  font-size: 24px;
+}
+
+.logo-text {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Kis CÉGEKNEK plecsni a logó mellett */
+.logo-badge {
+  font-size: 10px;
+  background-color: #1e293b;
+  color: white;
+  padding: 3px 6px;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+
+/* Navigációs linkek */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-left: auto; 
+  margin-right: 30px; 
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #64748b;
+  font-size: 15px;
+  font-weight: 600; 
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #3b82f6; 
+}
+
+/* Kiemelt Új Hirdetés gomb */
+.highlight-link {
+  color: #2563eb;
+  background-color: #eff6ff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #bfdbfe;
+}
+
+.highlight-link:hover {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* --- PROFIL RÉSZ --- */
+.navbar-profile-section {
+  display: flex;
+  align-items: center;
+  gap: 15px; 
+}
+
+.company-name-text {
+  font-size: 15px;
+  font-weight: 600; 
+  color: #475569; 
+}
+
+.company-profile-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px; /* Nem teljesen kerek, hanem céges, lekerekített négyzet! */
+  background-color: #f1f5f9; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer; 
+  font-size: 20px;
+  border: 2px solid #e2e8f0;
+  transition: all 0.2s ease; 
+}
+
+.company-profile-icon:hover {
+  border-color: #3b82f6; 
+  transform: scale(1.05); 
+}

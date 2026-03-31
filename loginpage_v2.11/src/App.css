@@ -1,0 +1,32 @@
+/* App.css */
+.login-page {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Bal oldal - Űrlap terület */
+.login-card {
+  flex: 1; /* A képernyő 50%-a */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 10%; /* Beljebb tolja az űrlapot középre */
+  background-color: #ffffff;
+}
+
+/* Jobb oldal - Kép terület */
+.login-image {
+  flex: 1; /* A képernyő másik 50%-a */
+  margin: 16px; /* A dizájn szerinti belső keret */
+  background-image: url("/public/images/login_pic.png"); /* Public mappából olvassa */
+  background-size: cover;
+  background-position: center;
+  border-radius: 32px; /* Kerekített sarkok a képnek */
+  position: relative;
+  display: flex;
+  align-items: flex-end; /* A szöveget az aljára teszi */
+}

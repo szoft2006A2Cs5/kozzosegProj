@@ -1,0 +1,96 @@
+.job-details-page { background-color: #f8fafc; min-height: 100vh; padding-bottom: 80px; font-family: 'Inter', sans-serif; }
+.jd-container { max-width: 1200px; margin: 0 auto; padding: 25px 20px 40px 20px; }
+
+@keyframes slideUpFadeJob { 0% { opacity: 0; transform: translateY(40px); } 100% { opacity: 1; transform: translateY(0); } }
+.job-anim-wrapper { opacity: 0; animation: slideUpFadeJob 0.6s ease-out forwards; }
+.job-hover-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.job-hover-card:hover { transform: translateY(-4px); box-shadow: 0 12px 20px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -5px rgba(0, 0, 0, 0.04); }
+
+.jd-breadcrumbs { font-size: 14px; color: #64748b; margin-bottom: 20px; }
+.jd-breadcrumbs span { cursor: pointer; color: #3b82f6; transition: color 0.2s; }
+.jd-breadcrumbs span:hover { color: #1d4ed8; text-decoration: underline; }
+.jd-breadcrumbs strong { color: #1e293b; }
+
+.jd-layout { display: grid; grid-template-columns: 2fr 1fr; gap: 30px; margin-bottom: 40px; }
+@media (max-width: 992px) { .jd-layout { grid-template-columns: 1fr; } }
+
+.jd-left-column { display: flex; flex-direction: column; gap: 25px; }
+
+.jd-header-card { background: white; padding: 30px; border-radius: 16px; border: 1px solid #e2e8f0; box-shadow: 0 2px 4px rgba(0,0,0,0.02); }
+.jd-badges { margin-bottom: 15px; }
+.jd-badge { background-color: #eff6ff; color: #2563eb; padding: 6px 12px; border-radius: 20px; font-size: 12px; font-weight: 800; text-transform: uppercase; }
+.jd-main-title { font-size: 32px; color: #0f172a; margin: 0 0 25px 0; font-weight: 800; line-height: 1.2; }
+
+.jd-company-card { display: flex; align-items: center; padding: 15px 20px; background: #f8fafc; border-radius: 12px; border: 1px solid #e2e8f0; }
+.jd-company-avatar { width: 50px; height: 50px; border-radius: 50%; background-color: #f1f5f9; display: flex; align-items: center; justify-content: center; font-size: 24px; margin-right: 15px; }
+.jd-company-info h3 { margin: 0 0 5px 0; font-size: 16px; color: #1e293b; }
+.jd-company-info p { margin: 0; font-size: 13px; color: #64748b; }
+.jd-profile-link-btn { background: transparent; border: none; color: #2563eb; font-weight: 600; font-size: 14px; cursor: pointer; margin-left: auto; }
+.jd-profile-link-btn:hover { text-decoration: underline; }
+
+.jd-content-card { background: white; padding: 30px; border-radius: 16px; border: 1px solid #e2e8f0; box-shadow: 0 2px 4px rgba(0,0,0,0.02); }
+.jd-card-title { font-size: 20px; color: #1e293b; margin: 0 0 20px 0; display: flex; align-items: center; gap: 10px; }
+.jd-description-text p { color: #475569; line-height: 1.7; font-size: 15px; margin-bottom: 15px; }
+.jd-divider { border-top: 1px solid #f1f5f9; margin: 30px 0; }
+.jd-req-title { margin-top: 0; }
+.jd-requirements-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+@media (max-width: 600px) { .jd-requirements-grid { grid-template-columns: 1fr; } }
+.jd-req-item { background-color: #f8fafc; padding: 12px 15px; border-radius: 8px; font-size: 14px; color: #334155; display: flex; align-items: center; gap: 10px; }
+.jd-req-item span { color: #16a34a; font-weight: bold; }
+
+.jd-right-column { display: flex; flex-direction: column; gap: 25px; }
+
+.jd-reward-card { background: white; padding: 25px; border-radius: 16px; border: 1px solid #e2e8f0; box-shadow: 0 2px 4px rgba(0,0,0,0.02); }
+.jd-reward-subtitle { margin: 0 0 10px 0; font-size: 14px; color: #64748b; font-weight: 600; }
+.jd-reward-title { margin: 0 0 20px 0; font-size: 28px; color: #1e293b; font-weight: 800; display: flex; align-items: center; gap: 10px; }
+.jd-reward-title span { font-size: 13px; font-weight: 500; color: #94a3b8; }
+.jd-apply-btn { width: 100%; padding: 14px; background-color: #2563eb; color: white; border: none; border-radius: 10px; font-size: 16px; font-weight: 700; cursor: pointer; transition: all 0.2s; margin-bottom: 15px; }
+.jd-apply-btn:hover:not(:disabled) { background-color: #1d4ed8; }
+.jd-apply-btn:disabled { background-color: #cbd5e1; color: #f8fafc; cursor: not-allowed; }
+
+.jd-action-buttons { display: flex; gap: 10px; }
+.jd-action-btn { flex: 1; padding: 10px; background-color: #f1f5f9; border: none; border-radius: 8px; color: #475569; font-weight: 600; cursor: pointer; transition: background 0.2s; }
+.jd-action-btn:hover { background-color: #e2e8f0; }
+
+.jd-info-card { background: white; padding: 25px; border-radius: 16px; border: 1px solid #e2e8f0; box-shadow: 0 2px 4px rgba(0,0,0,0.02); display: flex; flex-direction: column; gap: 20px; }
+.jd-info-row { display: flex; gap: 15px; align-items: flex-start; }
+.jd-info-icon { width: 36px; height: 36px; background-color: #eff6ff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0; }
+.jd-info-content h4 { margin: 0 0 5px 0; font-size: 14px; color: #1e293b; }
+.jd-info-content p { margin: 0 0 5px 0; font-size: 14px; color: #475569; }
+.jd-sub-info { display: block; font-size: 12px; color: #94a3b8; margin-bottom: 5px; }
+
+.jd-spots-left { display: inline-block; font-size: 12px; color: #16a34a; font-weight: 700; }
+.jd-spots-full { color: #ef4444; }
+
+.jd-map-container { position: relative; width: 100%; height: 120px; border-radius: 12px; overflow: hidden; margin-top: 10px; }
+.jd-map-image { width: 100%; height: 100%; object-fit: cover; }
+.jd-map-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; border: 1px solid #e2e8f0; padding: 8px 15px; border-radius: 8px; font-weight: 700; font-size: 13px; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: transform 0.2s; }
+.jd-map-btn:hover { transform: translate(-50%, -52%); }
+
+.jd-similar-section { padding-top: 20px; }
+.jd-similar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; margin-top: 20px; }
+@media (max-width: 992px) { .jd-similar-grid { grid-template-columns: 1fr; } }
+.jd-similar-card { background: white; border-radius: 12px; border: 1px solid #e2e8f0; box-shadow: 0 2px 4px rgba(0,0,0,0.02); overflow: hidden; cursor: pointer; display: flex; flex-direction: column; }
+.jd-similar-image-placeholder { height: 140px; background-color: #f1f5f9; display: flex; align-items: center; justify-content: center; font-size: 36px; }
+.jd-similar-content { padding: 15px; flex: 1; }
+.jd-similar-category { background-color: #eff6ff; color: #2563eb; padding: 4px 8px; border-radius: 6px; font-size: 11px; font-weight: 800; text-transform: uppercase; margin-bottom: 10px; display: inline-block; }
+.jd-similar-title { margin: 0 0 5px 0; font-size: 16px; color: #1e293b; font-weight: 700; }
+.jd-similar-company { margin: 0; font-size: 13px; color: #64748b; }
+.jd-similar-footer { padding: 10px 15px; border-top: 1px solid #f1f5f9; display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #94a3b8; }
+.jd-similar-oraszamBadge { background-color: #f8fafc; color: #1e293b; padding: 3px 8px; border-radius: 12px; font-weight: 600; }
+
+.custom-modal-overlay { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: rgba(15, 23, 42, 0.5); backdrop-filter: blur(5px); display: flex; align-items: center; justify-content: center; z-index: 9999; animation: modalFadeIn 0.3s ease; }
+.custom-modal-box { background-color: white; padding: 40px; border-radius: 20px; max-width: 450px; width: 90%; text-align: center; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); animation: modalPopIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+.modal-icon-container { width: 60px; height: 60px; background-color: #fee2e2; color: #ef4444; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; margin: 0 auto 20px auto; }
+.modal-icon-container.success { background-color: #dcfce7; color: #16a34a; }
+.modal-alert-title { margin: 0 0 10px 0; font-size: 22px; color: #1e293b; font-weight: 800; }
+.modal-alert-text { margin: 0 0 30px 0; font-size: 15px; color: #64748b; line-height: 1.6; }
+.modal-alert-buttons { display: flex; gap: 15px; justify-content: center; }
+.modal-btn-back { flex: 1; padding: 12px 20px; background-color: white; color: #475569; border: 1px solid #cbd5e1; border-radius: 10px; font-weight: 700; font-size: 15px; cursor: pointer; transition: all 0.2s; }
+.modal-btn-back:hover { background-color: #f1f5f9; border-color: #94a3b8; }
+.modal-btn-login { flex: 1; padding: 12px 20px; background-color: #2563eb; color: white; border: none; border-radius: 10px; font-weight: 700; font-size: 15px; cursor: pointer; transition: background-color 0.2s; }
+.modal-btn-login:hover { background-color: #1d4ed8; }
+.modal-btn-success { flex: 1; padding: 12px 20px; background-color: #16a34a; color: white; border: none; border-radius: 10px; font-weight: 700; font-size: 15px; cursor: pointer; transition: background-color 0.2s; }
+.modal-btn-success:hover { background-color: #15803d; }
+@keyframes modalFadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes modalPopIn { from { opacity: 0; transform: scale(0.8) translateY(20px); } to { opacity: 1; transform: scale(1) translateY(0); } }

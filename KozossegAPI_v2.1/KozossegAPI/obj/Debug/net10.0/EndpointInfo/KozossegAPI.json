@@ -1,0 +1,597 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "KozossegAPI",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Auth/login": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Ceg": {
+      "get": {
+        "tags": [
+          "Ceg"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Ceg"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Ceg"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Ceg"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Ceg"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Ceg/{id}": {
+      "get": {
+        "tags": [
+          "Ceg"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Diak": {
+      "get": {
+        "tags": [
+          "Diak"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Diak"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Diak"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Diak"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Diak"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Diak/{id}": {
+      "get": {
+        "tags": [
+          "Diak"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Diak"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Diak"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Diak"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Diak"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Jelentkezes": {
+      "post": {
+        "tags": [
+          "Jelentkezes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Jelentkezes"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Jelentkezes"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Jelentkezes"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Jelentkezes/diak/{diakId}": {
+      "get": {
+        "tags": [
+          "Jelentkezes"
+        ],
+        "parameters": [
+          {
+            "name": "diakId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Jelentkezes/munka/{munkaId}": {
+      "get": {
+        "tags": [
+          "Jelentkezes"
+        ],
+        "parameters": [
+          {
+            "name": "munkaId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Munka": {
+      "get": {
+        "tags": [
+          "Munka"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Munka"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Munka"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Munka"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Munka"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Munka/{id}": {
+      "get": {
+        "tags": [
+          "Munka"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Munka"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Ceg": {
+        "type": "object",
+        "properties": {
+          "ceg_id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "cegnev": {
+            "type": "string",
+            "nullable": true
+          },
+          "ceg_email": {
+            "type": "string",
+            "nullable": true
+          },
+          "cim": {
+            "type": "string",
+            "nullable": true
+          },
+          "adoszam": {
+            "type": "string",
+            "nullable": true
+          },
+          "jelszo": {
+            "type": "string",
+            "nullable": true
+          },
+          "telefonszam": {
+            "type": "string",
+            "nullable": true
+          },
+          "is_active": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "verification_token": {
+            "type": "string",
+            "nullable": true
+          },
+          "dokumentumok": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Dokumentum"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Diak": {
+        "type": "object",
+        "properties": {
+          "diak_id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nev": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "jelszo": {
+            "type": "string",
+            "nullable": true
+          },
+          "iskola": {
+            "type": "string",
+            "nullable": true
+          },
+          "telefonszam": {
+            "type": "string",
+            "nullable": true
+          },
+          "igazolas_pdf": {
+            "type": "string",
+            "nullable": true
+          },
+          "ledolgozott_ora": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "is_active": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "verification_token": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Dokumentum": {
+        "type": "object",
+        "properties": {
+          "doku_id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ceg_id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ceg": {
+            "$ref": "#/components/schemas/Ceg"
+          },
+          "pdf_link": {
+            "type": "string",
+            "nullable": true
+          },
+          "alairas_datuma": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Jelentkezes": {
+        "type": "object",
+        "properties": {
+          "munka_id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "munka": {
+            "$ref": "#/components/schemas/Munka"
+          },
+          "diak_id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "diak": {
+            "$ref": "#/components/schemas/Diak"
+          },
+          "jelentkezes_ideje": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "munka_statusz": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LoginDTO": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "jelszo": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Munka": {
+        "type": "object",
+        "properties": {
+          "munka_id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ceg_id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ceg": {
+            "$ref": "#/components/schemas/Ceg"
+          },
+          "munka_nev": {
+            "type": "string",
+            "nullable": true
+          },
+          "cim": {
+            "type": "string",
+            "nullable": true
+          },
+          "idopont": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "oraszam": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "letszam": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "leiras": {
+            "type": "string",
+            "nullable": true
+          },
+          "statusz": {
+            "type": "string",
+            "nullable": true
+          },
+          "kategoria": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "scheme": "Bearer",
+        "bearerFormat": "JWT"
+      }
+    }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
+}

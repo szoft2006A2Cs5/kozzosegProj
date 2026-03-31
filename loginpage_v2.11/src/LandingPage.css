@@ -1,0 +1,294 @@
+/* --- Alap beállítások és Változók (KÉK TÉMA) --- */
+:root {
+    --primary-blue: #004fe3; /* A fő kék színünk */
+    --primary-blue-hover: #003bb3;
+    --secondary-blue-bg: #f0f7ff; /* Nagyon világos kék háttérnek */
+    --dark-blue-text: #1e293b;
+    --text-gray: #64748b;
+    --footer-bg: #f8f9fa;
+    --dark-cta-bg: #0f172a; /* Sötétkék az alsó sávhoz */
+    --border-radius: 16px;
+}
+
+.landing-page-container {
+    font-family: 'Inter', sans-serif;
+    color: var(--dark-blue-text);
+    background-color: white;
+    /*overflow-x: hidden;*/
+}
+
+/* --- Gombok és Badgek (Globális) --- */
+.lp-btn {
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 0.95rem;
+    border: none;
+}
+
+.lp-btn-large {
+    padding: 16px 32px;
+    font-size: 1.1rem;
+}
+
+.lp-btn-primary {
+    background-color: var(--primary-blue);
+    color: white;
+}
+.lp-btn-primary:hover { background-color: var(--primary-blue-hover); box-shadow: 0 4px 12px rgba(0, 79, 227, 0.2); }
+
+.lp-btn-outline {
+    background-color: transparent;
+    border: 2px solid var(--primary-blue);
+    color: var(--primary-blue);
+}
+.lp-btn-outline:hover { background-color: var(--secondary-blue-bg); }
+
+.lp-btn-outline-light {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+.lp-btn-outline-light:hover { background-color: rgba(255,255,255,0.1); }
+
+.lp-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: var(--secondary-blue-bg);
+    color: var(--primary-blue);
+    font-weight: 700;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+}
+
+/* --- 1. Navbar (Beépített) --- */
+.lp-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #f5f5f5;
+    
+}.lp-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%; /* Kicsit szellősebb belső tér */
+    background: rgba(255, 255, 255, 0.95); /* Enyhe áttetszőség */
+    backdrop-filter: blur(10px); /* Modern üveghatás */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    /* Halvány elválasztó vonal és nagyon puha árnyék */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03); 
+}
+
+.lp-logo { display: flex; align-items: center; gap: 10px; }
+.logo-icon { font-size: 1.5rem; }
+.logo-text { font-weight: 800; font-size: 1.2rem; }
+
+.lp-nav-links { display: flex; gap: 30px; }
+.lp-nav-links span { color: var(--text-gray); font-weight: 600; cursor: pointer; }
+.lp-nav-links span:hover { color: var(--primary-blue); }
+
+.lp-auth-buttons { display: flex; gap: 15px; }
+
+/* --- 2. Hero Szekció --- */
+.lp-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 8% 120px; /* Több hely alul-felül */
+    gap: 80px; /* Nagyobb rés a kép és a szöveg között */
+}
+
+.lp-hero-content { flex: 1; max-width: 600px; }
+.lp-hero-content h1 { font-size: 3.5rem; line-height: 1.2; margin-bottom: 20px; color: var(--dark-blue-text); }
+.highlight-blue { color: var(--primary-blue); }
+.lp-hero-sub { font-size: 1.1rem; color: var(--text-gray); margin-bottom: 40px; line-height: 1.6; }
+.lp-hero-buttons { display: flex; gap: 20px; }
+
+.lp-hero-image-container { flex: 1; display: flex; justify-content: center; }
+/* Placeholder stílus a képnek */
+.lp-hero-img_placeholder {
+    width: 100%;
+    max-width: 600px;
+    height: 400px;
+    background-color: #e2e8f0; /* Szürke placeholder */
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}.lp-hero-image-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.lp-hero-img_placeholder {
+    width: 100%;
+    max-width: 550px; /* Pontosabb méretarány a szöveghez képest */
+    height: auto;
+    aspect-ratio: 4 / 3; /* Tartjuk a kép arányait */
+    object-fit: cover;
+    border-radius: 24px; /* Kicsit kerekebb sarkok a modern hatásért */
+    /* A "profi" árnyék: több rétegű, hogy puha legyen */
+    box-shadow: 
+        0 20px 25px -5px rgba(0, 0, 0, 0.1), 
+        0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* --- 3. Elválasztó --- */
+.lp-divider-text { text-align: center; padding: 60px 20px; }
+.lp-divider-text h2 { font-size: 2.5rem; margin-bottom: 10px; }
+.lp-divider-text p { color: var(--text-gray); font-size: 1.1rem; }
+
+/* --- 4. Info Kártyák --- */
+.lp-cards-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px 5% 100px;
+    flex-wrap: wrap;
+}
+
+.lp-info-card {
+    background: white;
+    padding: 40px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    border: 1px solid #f1f5f9;
+    transition: transform 0.3s;
+}
+.lp-info-card:hover { transform: translateY(-5px); }
+
+.lp-card-icon { font-size: 2.5rem; margin-bottom: 20px; color: var(--primary-blue); }
+.lp-info-card h3 { font-size: 1.5rem; margin-bottom: 15px; }
+.lp-info-card p { color: var(--text-gray); margin-bottom: 30px; line-height: 1.6; }
+
+.lp-check-list { list-style: none; padding: 0; margin-bottom: 30px; }
+.lp-check-list li {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+}
+.lp-check-list li::before {
+    content: '✓'; /* Pipa ikon */
+    display: inline-block;
+    margin-right: 10px;
+    color: var(--primary-blue);
+    font-weight: bold;
+}
+
+.lp-card-link {
+    color: var(--primary-blue);
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex; align-items: center; gap: 8px;
+}
+.lp-card-link:hover { text-decoration: underline; }
+
+/* --- 5. Alsó CTA Sáv (Sötétkék) --- */
+.lp-bottom-cta {
+    background-color: var(--dark-cta-bg);
+    padding: 80px 5%;
+    text-align: center;
+    color: white;
+    border-radius: 30px 30px 0 0; /* Lekerekítés felül a kép alapján */
+    margin: 0 2%; /* Kicsit beljebb húzzuk a széleit */
+}
+.lp-cta-content h2 { font-size: 2.5rem; margin-bottom: 20px; color: white; }
+.lp-cta-content p { color: #94a3b8; margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto; }
+.lp-cta-buttons { display: flex; justify-content: center; gap: 20px; }
+
+/* --- 6. Footer --- */
+.lp-footer {
+    background-color: var(--footer-bg);
+    padding: 80px 5% 30px;
+    color: var(--text-gray);
+}
+.lp-footer-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+.lp-footer-brand { flex: 2; min-width: 250px; }
+.lp-footer-brand p { margin-top: 20px; line-height: 1.6; }
+.lp-footer-links { flex: 1; min-width: 150px; }
+.lp-footer-links h4 { color: var(--dark-blue-text); margin-bottom: 20px; font-size: 1.1rem; }
+.lp-footer-links ul { list-style: none; padding: 0; }
+.lp-footer-links li { margin-bottom: 12px; cursor: pointer; transition: color 0.2s; }
+.lp-footer-links li:hover { color: var(--primary-blue); }
+
+.lp-footer-bottom {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+}
+.lp-social-icons { display: flex; gap: 20px; }
+
+
+@keyframes slideUpFadeLp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px); /* 40 pixelről indul lentről */
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 2. Hero Szekció - Szövegek lépcsőzetes megjelenése */
+.lp-hero-content h1,
+.lp-hero-content .lp-hero-sub,
+.lp-hero-content .lp-hero-buttons {
+  opacity: 0; /* Alapból elrejtjük */
+  animation: slideUpFadeLp 0.8s ease-out forwards;
+}
+
+/* Késleltetjük őket, hogy sorban jöjjenek be */
+.lp-hero-content h1 {
+  animation-delay: 0.1s; /* A Főcím indul először */
+}
+.lp-hero-content .lp-hero-sub {
+  animation-delay: 0.3s; /* Utána az alcím */
+}
+.lp-hero-content .lp-hero-buttons {
+  animation-delay: 0.5s; /* Végül a gombok */
+}
+
+/* 3. Hero Szekció - A Kép beúszása (Kicsit később érkezik, hogy látványos legyen) */
+.lp-hero-image-container {
+  opacity: 0;
+  animation: slideUpFadeLp 1s ease-out forwards;
+  animation-delay: 0.4s;
+}
+
+/* 4. Info Kártyák (A 3 doboz egymás után úszik be) */
+.lp-info-card {
+  opacity: 0;
+  animation: slideUpFadeLp 0.8s ease-out forwards;
+}
+
+/* A kártyák "hullámban" érkeznek meg */
+.lp-info-card:nth-child(1) { animation-delay: 0.2s; }
+.lp-info-card:nth-child(2) { animation-delay: 0.4s; }
+.lp-info-card:nth-child(3) { animation-delay: 0.6s; }

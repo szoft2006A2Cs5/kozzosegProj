@@ -1,0 +1,367 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\model\\munka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\model\\munka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\model\\diak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\model\\diak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\model\\jelentkezes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\model\\jelentkezes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\controllers\\jelentkezescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\controllers\\jelentkezescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\kozossegapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\kozossegapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\kozossegapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\kozossegapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\controllers\\munkacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\controllers\\munkacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\controllers\\cegcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\controllers\\cegcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\model\\ceg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\model\\ceg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\model\\dokumentum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\model\\dokumentum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\auth\\tokenmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\auth\\tokenmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\controllers\\diakcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\controllers\\diakcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\model\\kozossegdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\model\\kozossegdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\kozossegapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\kozossegapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|c:\\users\\gomba\\desktop\\vizsgaremek\\kozossegapi_v2.1\\kozossegapi\\model\\emailverification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0604B603-9400-5242-61AB-0D1B13572121}|KozossegAPI\\KozossegAPI.csproj|solutionrelative:kozossegapi\\model\\emailverification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\KozossegAPI\\KozossegAPI\\Model\\Kapcsolattarto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\Kozosseg.test\\AuthControllerTest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kozosseg.test\\AuthControllerTest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\Kozosseg.test\\MSTestSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kozosseg.test\\MSTestSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthControllerTest.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\Kozosseg.test\\AuthControllerTest.cs",
+              "RelativeDocumentMoniker": "Kozosseg.test\\AuthControllerTest.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\Kozosseg.test\\AuthControllerTest.cs",
+              "RelativeToolTip": "Kozosseg.test\\AuthControllerTest.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T13:31:57.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TokenManager.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Auth\\TokenManager.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Auth\\TokenManager.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Auth\\TokenManager.cs",
+              "RelativeToolTip": "KozossegAPI\\Auth\\TokenManager.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAUwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T12:58:01.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JelentkezesController.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Controllers\\JelentkezesController.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Controllers\\JelentkezesController.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Controllers\\JelentkezesController.cs",
+              "RelativeToolTip": "KozossegAPI\\Controllers\\JelentkezesController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T19:50:00.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "KozossegAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.csproj",
+              "RelativeDocumentMoniker": "KozossegAPI\\KozossegAPI.csproj",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.csproj",
+              "RelativeToolTip": "KozossegAPI\\KozossegAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-22T19:22:56.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Jelentkezes.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\Jelentkezes.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Model\\Jelentkezes.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\Jelentkezes.cs",
+              "RelativeToolTip": "KozossegAPI\\Model\\Jelentkezes.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T18:43:59.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "KozossegDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\KozossegDbContext.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Model\\KozossegDbContext.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\KozossegDbContext.cs",
+              "RelativeToolTip": "KozossegAPI\\Model\\KozossegDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T19:35:46.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\Kozosseg.test\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "Kozosseg.test\\MSTestSettings.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\Kozosseg.test\\MSTestSettings.cs",
+              "RelativeToolTip": "Kozosseg.test\\MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:28:35.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Program.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Program.cs",
+              "RelativeToolTip": "KozossegAPI\\Program.cs",
+              "ViewState": "AgIAAEsAAAAA+Gncm/8FwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T18:37:18.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Diak.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\Diak.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Model\\Diak.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\Diak.cs",
+              "RelativeToolTip": "KozossegAPI\\Model\\Diak.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwBsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T18:44:04.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Munka.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\Munka.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Model\\Munka.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\Munka.cs",
+              "RelativeToolTip": "KozossegAPI\\Model\\Munka.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T18:43:49.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "KozossegAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwDoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T19:23:12.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DiakController.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Controllers\\DiakController.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Controllers\\DiakController.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Controllers\\DiakController.cs",
+              "RelativeToolTip": "KozossegAPI\\Controllers\\DiakController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAqwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T19:47:38.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KozossegAPI",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.csproj",
+              "RelativeDocumentMoniker": "KozossegAPI\\KozossegAPI.csproj",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.csproj",
+              "RelativeToolTip": "KozossegAPI\\KozossegAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-22T19:19:19.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MunkaController.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Controllers\\MunkaController.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Controllers\\MunkaController.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Controllers\\MunkaController.cs",
+              "RelativeToolTip": "KozossegAPI\\Controllers\\MunkaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T19:49:45.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Ceg.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\Ceg.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Model\\Ceg.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\Ceg.cs",
+              "RelativeToolTip": "KozossegAPI\\Model\\Ceg.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCYAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T18:43:01.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dokumentum.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\Dokumentum.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Model\\Dokumentum.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\Dokumentum.cs",
+              "RelativeToolTip": "KozossegAPI\\Model\\Dokumentum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T18:44:11.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CegController.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Controllers\\CegController.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Controllers\\CegController.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Controllers\\CegController.cs",
+              "RelativeToolTip": "KozossegAPI\\Controllers\\CegController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwA8AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T19:48:57.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "KozossegAPI\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\appsettings.Development.json",
+              "RelativeToolTip": "KozossegAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-21T18:46:56.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "KozossegAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\appsettings.json",
+              "RelativeToolTip": "KozossegAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-25T12:40:49.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "KozossegAPI.http",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.http",
+              "RelativeDocumentMoniker": "KozossegAPI\\KozossegAPI.http",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.http",
+              "RelativeToolTip": "KozossegAPI\\KozossegAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-01-25T13:40:28.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmailVerification.cs",
+              "DocumentMoniker": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\EmailVerification.cs",
+              "RelativeDocumentMoniker": "KozossegAPI\\Model\\EmailVerification.cs",
+              "ToolTip": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\Model\\EmailVerification.cs",
+              "RelativeToolTip": "KozossegAPI\\Model\\EmailVerification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T12:25:04.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Kapcsolattarto.cs",
+              "DocumentMoniker": "D:\\KozossegAPI\\KozossegAPI\\Model\\Kapcsolattarto.cs",
+              "ToolTip": "D:\\KozossegAPI\\KozossegAPI\\Model\\Kapcsolattarto.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T18:44:03.147Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

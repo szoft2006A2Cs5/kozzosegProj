@@ -1,0 +1,114 @@
+/* NavbarStudent.css */
+
+.student-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  padding: 15px 40px;
+  background-color: white;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+  
+  /* --- EZT A SORT JAVÍTOTTUK --- */
+  position: sticky; 
+  
+  top: 0;
+  left: 0;
+  
+  width: 100%;
+  z-index: 1000;
+  box-sizing: border-box; 
+}
+
+.dashboard-container {
+  margin-top: 75px; /* Ez pontosan akkora helyet hagy, amekkora a Navbar! */
+  /* a többi eddigi stílusod... */
+}
+
+/* Logo rész */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.logo-icon {
+  font-size: 24px;
+}
+
+.logo-text {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+/* Navigációs linkek (Középen) */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-left: auto; /* Kitolja a linkeket jobbra, de a profil elé */
+  margin-right: 30px; /* Hely a profil rész előtt */
+}
+
+/* KICSIT VASTAGABB SZAVAK */
+.nav-link {
+  text-decoration: none;
+  color: #64748b;
+  font-size: 15px;
+  font-weight: 600; /* 500-ról 600-ra emelve, jobban kiemeli a szöveget */
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #3b82f6; 
+}
+
+/* --- KISEBB ÓRASZÁMOLÓ BADGE --- */
+.hours-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px; /* Kisebb belső margók */
+  border-radius: 20px;
+  background-color: #f8fafc;
+  border: 2px solid; /* A színt a JSX adja dinamikusan */
+  font-weight: 700;
+  font-size: 13px; /* Kisebb, letisztultabb betűméret */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  cursor: default;
+}
+
+/* --- PROFIL RÉSZ (Jobb szél) STÍLUSAI --- */
+.navbar-profile-section {
+  display: flex;
+  align-items: center;
+  gap: 15px; 
+}
+
+.user-name-text {
+  font-size: 15px;
+  font-weight: 600; /* Ez is kapott egy kis extra vastagságot */
+  color: #475569; 
+}
+
+.user-profile-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%; 
+  background-color: #eff6ff; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer; 
+  font-size: 20px;
+  border: 2px solid #e2e8f0;
+  transition: all 0.2s ease; 
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.user-profile-icon:hover {
+  border-color: #3b82f6; 
+  transform: scale(1.05); 
+}
