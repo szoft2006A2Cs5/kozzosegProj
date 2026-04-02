@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.csproj": {}
+    "C:\\Users\\gomba\\Desktop\\KozossegGIT\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.csproj": {
+    "C:\\Users\\gomba\\Desktop\\KozossegGIT\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.csproj",
+        "projectUniqueName": "C:\\Users\\gomba\\Desktop\\KozossegGIT\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.csproj",
         "projectName": "KozossegAPI",
-        "projectPath": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.csproj",
+        "projectPath": "C:\\Users\\gomba\\Desktop\\KozossegGIT\\KozossegAPI_v2.1\\KozossegAPI\\KozossegAPI.csproj",
         "packagesPath": "C:\\Users\\gomba\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\gomba\\Desktop\\Vizsgaremek\\KozossegAPI_v2.1\\KozossegAPI\\obj\\",
+        "outputPath": "C:\\Users\\gomba\\Desktop\\KozossegGIT\\KozossegAPI_v2.1\\KozossegAPI\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

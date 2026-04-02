@@ -3,7 +3,6 @@
 .munkak-page-container {
   min-height: 100vh;
   background-color: #f8fafc;
-  
 }
 
 .munkak-layout-wrapper {
@@ -14,7 +13,7 @@
   gap: 30px;
 }
 
-/* --- OLDALSÓ SZŰRŐ SÁV: Szélesebbre véve! --- */
+/* --- OLDALSÓ SZŰRŐ SÁV --- */
 .munkak-sidebar {
   margin-left: -80px; 
   margin-right: 40px;
@@ -28,6 +27,7 @@
   flex-direction: column;
   gap: 25px;
   height: fit-content; 
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); /* Pici árnyék a profibb kinézetért */
 }
 
 .sidebar-header {
@@ -67,11 +67,14 @@
   background-color: #f8fafc;
   font-family: inherit;
   font-size: 14px;
+  box-sizing: border-box;
 }
 
 .sidebar-input:focus {
   outline: none;
-  border-color: #3b82f6; 
+  border-color: #1d4ed8; 
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.1);
 }
 
 .search-input-wrapper,
@@ -92,14 +95,24 @@
 .hours-range-display {
   font-size: 16px;
   font-weight: bold;
-  color: #3b82f6; 
+  color: #1d4ed8; 
   margin-bottom: 10px;
   text-align: center;
 }
 
+/* KÉK CSÚSZKA JAVÍTÁS */
 .hours-slider {
   width: 100%;
   cursor: pointer;
+  accent-color: #1d4ed8;
+  
+  /* EZEK A SOROK JAVÍTJÁK A HIBÁT: Lenyomjuk a máshonnan jövő paddinget és keretet */
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none;
+  margin: 10px 0;
 }
 
 .category-checkboxes {
@@ -108,23 +121,58 @@
   gap: 12px; 
 }
 
-.checkbox-label {
-  display: flex;
+/* EGYEDI, MODERN CHECKBOXOK JAVÍTÁSA */
+/* Itt van a varázslat: a .filter-section .checkbox-label felülírja a hibás nagybetűs blokkot */
+.filter-section .checkbox-label {
+  display: flex !important;
+  flex-direction: row;
   align-items: center; 
-  gap: 20px; 
+  gap: 12px; 
   font-size: 14px;
+  font-weight: 500;
   color: #475569;
+  text-transform: none; /* Visszavált normál kisbetűre */
+  letter-spacing: normal;
+  margin-bottom: 0;
   cursor: pointer;
+  user-select: none;
 }
 
 .checkbox-label input[type="checkbox"] {
-  margin: 0; 
-  padding: 0;
-  width: 16px;
-  height: 16px;
-  min-width: 16px; 
-  accent-color: #3b82f6; 
+  appearance: none;
+  background-color: #fff;
+  margin: 0;
+  font: inherit;
+  color: currentColor;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #cbd5e1;
+  border-radius: 6px;
+  display: grid;
+  place-content: center;
+  transition: all 0.2s ease-in-out;
   cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"]::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  transform: scale(0);
+  transition: 120ms transform ease-in-out;
+  box-shadow: inset 1em 1em white;
+  background-color: white;
+  transform-origin: center;
+  clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%); /* Pipálás ikon SVG nélkül */
+}
+
+.checkbox-label input[type="checkbox"]:checked {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.checkbox-label input[type="checkbox"]:checked::before {
+  transform: scale(1);
 }
 
 .quick-locations {
@@ -146,7 +194,7 @@
 
 .location-tag-btn:hover {
   background-color: #eff6ff;
-  border-color: #3b82f6;
+  border-color: #1d4ed8;
   color: #1d4ed8;
 }
 
@@ -213,7 +261,7 @@
 .filter-tag-btn.text-link {
   background: transparent;
   border: none;
-  color: #3b82f6; 
+  color: #1d4ed8; 
   font-weight: bold;
   padding-left: 0;
 }
@@ -233,11 +281,11 @@
   color: #1e293b;
 }
 
-/* --- MUNKAKÁRTYÁK RÁCS: Szigorúan 3 oszlop! --- */
+/* --- MUNKAKÁRTYÁK RÁCS --- */
 .munkak-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr); 
-  gap: 20px;
+  gap: 24px; /* Kicsit nagyobb hely a kártyák között */
   margin-bottom: 40px;
 }
 
@@ -254,32 +302,30 @@
 /* --- KÁRTYA STÍLUSOK --- */
 .munka-card {
   background: white;
-  border-radius: 15px;
+  border-radius: 16px;
   overflow: hidden; 
   border: 1px solid #e2e8f0;
   display: flex;
   flex-direction: column;
-  
-  /* Ez a sor felel a smooth lebegésért! */
+  height: 100%;
   transition: transform 0.3s ease, box-shadow 0.3s ease; 
 }
 
 .munka-card:hover {
-  
-  transform: translateY(-5px); /* <--- EZT ADJUK HOZZÁ */
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transform: translateY(-6px); 
+  box-shadow: 0 12px 20px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
 }
 
 .munka-card-animation-wrapper {
-  opacity: 0; /* Alapból elrejtjük */
-  animation: slideUpFadeDouble 0.6s ease-out forwards; /* <--- Az animáció itt fut le! */
-  width: 100%; /* Kitölti a grid oszlopát */
+  opacity: 0;
+  animation: slideUpFadeDouble 0.6s ease-out forwards;
+  width: 100%;
 }
 
 .card-image-wrapper {
   position: relative;
   width: 100%;
-  height: 180px; 
+  height: 190px; 
 }
 
 .card-image {
@@ -291,12 +337,13 @@
 .card-badge {
   position: absolute;
   top: 15px;
-  background: rgba(255, 255, 255, 0.9); 
+  background: rgba(255, 255, 255, 0.95); 
   color: #1e293b;
-  padding: 5px 10px;
-  border-radius: 15px;
-  font-size: 11px;
-  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
 .card-badge-hours {
@@ -310,7 +357,7 @@
 }
 
 .card-content {
-  padding: 20px;
+  padding: 24px;
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -318,37 +365,41 @@
 
 .munka-category-badge {
   background: #eff6ff;
-  color: #3b82f6;
+  color: #1d4ed8;
   padding: 4px 10px;
   border-radius: 15px;
   font-size: 11px;
-  font-weight: bold;
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.5px;
   align-self: flex-start;
 }
 
 .munka-title {
-  margin: 10px 0 5px 0;
-  font-size: 18px;
-  color: #1e293b;
-  font-weight: bold;
+  margin: 12px 0 6px 0;
+  font-size: 19px;
+  color: #0f172a;
+  font-weight: 800;
 }
 
 .munka-company {
   color: #64748b;
   font-size: 14px;
-  margin-bottom: 10px;
+  margin-bottom: 15px;
+  font-weight: 500;
 }
 
 .munka-description {
   color: #475569;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.5;
-  margin-bottom: 20px;
-  height: 40px; 
-  overflow: hidden; 
-  text-overflow: ellipsis;
+  margin-bottom: 24px;
+  
+  /* Modern CSS trükk a 3. sornál történő elvágáshoz pontokkal (...) */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;  
+  overflow: hidden;
 }
 
 .card-footer {
@@ -356,18 +407,30 @@
   justify-content: space-between;
   align-items: center;
   border-top: 1px solid #f1f5f9;
-  padding-top: 15px;
+  padding-top: 16px;
   margin-top: auto; 
 }
 
 .card-location {
   font-size: 13px;
+  font-weight: 600;
   color: #64748b;
 }
 
 .card-apply-btn {
-  padding: 8px 15px;
+  padding: 10px 18px;
   font-size: 13px;
+  background-color: #1d4ed8;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.card-apply-btn:hover {
+  background-color: #1e40af;
 }
 
 .load-more-section {
@@ -376,7 +439,7 @@
 }
 
 .load-more-btn {
-  padding: 10px 20px;
+  padding: 12px 24px;
   background: white;
   border: 1px solid #e2e8f0;
   border-radius: 20px;
@@ -384,11 +447,12 @@
   font-size: 14px;
   font-weight: bold;
   cursor: pointer;
-  transition: background 0.2s;
+  transition: all 0.2s;
 }
 
 .load-more-btn:hover {
   background-color: #f1f5f9;
+  color: #1e293b;
 }
 
 @media (max-width: 1200px) {
@@ -406,6 +470,7 @@
   .munkak-sidebar {
     width: 100%;
     min-width: 100%;
+    margin: 0;
   }
 }
 
@@ -415,64 +480,24 @@
   }
 }
 
+@keyframes slideUpFadeDouble {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
 
 @keyframes slideUpFadeMunkak {
   0% { opacity: 0; transform: translateY(40px); }
   100% { opacity: 1; transform: translateY(0); }
 }
 
-/* Bal oldalsáv, Főcím, Szűrők késleltetett beúszása */
-.munkak-sidebar {
-  opacity: 0;
-  animation: slideUpFadeMunkak 0.6s ease-out forwards 0.1s;
-}
+.munkak-sidebar { opacity: 0; animation: slideUpFadeMunkak 0.6s ease-out forwards 0.1s; }
+.main-content-header { opacity: 0; animation: slideUpFadeMunkak 0.6s ease-out forwards 0.2s; }
+.active-filters-tags { opacity: 0; animation: slideUpFadeMunkak 0.6s ease-out forwards 0.3s; }
 
-.main-content-header {
-  opacity: 0;
-  animation: slideUpFadeMunkak 0.6s ease-out forwards 0.2s;
-}
-
-.active-filters-tags {
-  opacity: 0;
-  animation: slideUpFadeMunkak 0.6s ease-out forwards 0.3s;
-}
-
-/* =========================================
-   A KÁRTYÁK DUPLA KONTÉNERES TRÜKKJE
-========================================= */
-
-/* KÜLSŐ WRAPPER: Ez felel KIZÁRÓLAG a becsúszásért! */
-.munka-card-animation-wrapper {
-  opacity: 0;
-  animation: slideUpFadeMunkak 0.6s ease-out forwards;
-  width: 100%;
-}
-
-/* Vízesés a kártyákon (A grid gyerekei, azaz a wrapperek kapják a késleltetést) */
 .munkak-grid > div:nth-child(1) { animation-delay: 0.2s; }
 .munkak-grid > div:nth-child(2) { animation-delay: 0.3s; }
 .munkak-grid > div:nth-child(3) { animation-delay: 0.4s; }
 .munkak-grid > div:nth-child(4) { animation-delay: 0.5s; }
 .munkak-grid > div:nth-child(5) { animation-delay: 0.6s; }
 .munkak-grid > div:nth-child(6) { animation-delay: 0.7s; }
-.munkak-grid > div:nth-child(n+7) { animation-delay: 0.8s; } /* 6 felett egyszerre */
-
-/* BELSŐ KÁRTYA: Ez felel a kinézetért és a hover emelkedésért! */
-.munka-card {
-  background: white;
-  border-radius: 15px;
-  overflow: hidden;
-  border: 1px solid #e2e8f0;
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  
-  /* EZ CSINÁLJA A VAJPUHA LEBEGÉST (opacity és animation ide NEM KELL!) */
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-/* Hover: Felemelkedik és kap egy lágy árnyékot */
-.munka-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 20px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-}
+.munkak-grid > div:nth-child(n+7) { animation-delay: 0.8s; }

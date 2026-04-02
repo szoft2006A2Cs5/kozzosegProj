@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KozossegAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+36728f55e8f32e2d5cf3e2c1f54a6ea9312f702d")]
 [assembly: System.Reflection.AssemblyProductAttribute("KozossegAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KozossegAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

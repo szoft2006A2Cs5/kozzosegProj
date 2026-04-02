@@ -19,6 +19,52 @@ const Munkak = () => {
   const [selectedCategories, setSelectedCategories] = useState([]);
   const [locationSearch, setLocationSearch] = useState('');
 
+  // --- ÚJ: OKOS KÉP GENERÁTOR ---
+  // Ha a cég nem ad meg képet, a kategória alapján behúz egy profi fotót
+  const getDefaultImage = (category, title) => {
+    // Kisbetűssé tesszük és leszedjük a felesleges szóközöket a biztos egyezésért
+    const cat = category ? category.toLowerCase().trim() : '';
+    const name = title ? title.toLowerCase().trim() : '';
+
+    // 1. ÁLLATVÉDELEM (Kutyák, menhely) - Ez nálad már jó volt, maradjon a biztos ID
+    if (cat.includes('állat') || name.includes('kutya') || name.includes('menhely')) {
+      return 'https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=800&auto=format&fit=crop';
+    }
+
+    // 2. SPORT (Focipálya, futópálya, verseny) - LECSERÉLVE biztos sport képre
+    if (cat.includes('sport') || name.includes('verseny') || name.includes('foci') || name.includes('meccs')) {
+      return 'https://images.pexels.com/photos/10475536/pexels-photo-10475536.jpeg';
+    }
+
+    // 3. KÖRNYEZETVÉDELEM (Faültetés, park, természet)
+    if (cat.includes('környezet') || name.includes('takarítás') || name.includes('park') || name.includes('szemét')) {
+      return 'https://images.pexels.com/photos/7538360/pexels-photo-7538360.jpeg';
+    }
+
+    // 4. SZOCIÁLIS / IDŐSGONDOZÁS (Segítő kezek)
+    if (cat.includes('szociális') || cat.includes('idős') || name.includes('segítség')) {
+      return 'https://media.istockphoto.com/id/1444971252/hu/fot%C3%B3/gondnok-id%C5%91s-f%C3%A9rfival-aki-k%C3%A1v%C3%A9sz%C3%BCnetet-%C3%A9lvez.jpg?s=1024x1024&w=is&k=20&c=rjfu_PZhQHZcalZfEGbe0qTk5ofSbixaEgOM5dOWlyw=';
+    }
+
+    // 5. KULTURÁLIS / KÖZMŰVELŐDÉS (Könyvtár, színház, múzeum) - LECSERÉLVE könyvtárra
+    if (cat.includes('kultur') || cat.includes('közművel') || name.includes('könyv') || name.includes('múzeum')) {
+      return 'https://images.pexels.com/photos/17010584/pexels-photo-17010584.jpeg';
+    }
+
+    // 6. OKTATÁS (Iskola, gyerekek)
+    if (cat.includes('oktatás') || name.includes('tanítás') || name.includes('gyerek')) {
+      return 'https://images.pexels.com/photos/3401403/pexels-photo-3401403.jpeg';
+    }
+
+    // 7. EGÉSZSÉGÜGYI (Kórház, orvosi - de nem irodai!)
+    if (cat.includes('egészség')) {
+      return 'https://media.istockphoto.com/id/2207018387/hu/fot%C3%B3/%C3%B6nk%C3%A9ntes-s%C3%A9ta-a-kertben-id%C5%91s-n%C5%91vel-az-id%C5%91sek-otthon%C3%A1ban.jpg?s=1024x1024&w=is&k=20&c=3TgwU4e3Da_hlErVERv8PKQSPBOCTZbIUn5qjJOievE=';
+    }
+
+    // ALAPÉRTELMEZETT (Ha semmi nem talált, akkor egy általános közösségi kép, nem irodai!)
+    return 'https://images.pexels.com/photos/31874011/pexels-photo-31874011.jpeg';
+  };
+
   useEffect(() => {
     const token = localStorage.getItem('token');
     if (token) {
@@ -35,8 +81,6 @@ const Munkak = () => {
         if (response.data) {
           const aktivMunkak = response.data.filter(m => m.statusz === 'aktiv' || m.statusz === 'aktív');
           setJobs(aktivMunkak.reverse());
-
-          console.log("🕵️‍♂️ MUNKÁK A BACKENDBŐL:", aktivMunkak);
         }
       } catch (error) {
         console.error("Hiba a munkák lekérésekor:", error);
@@ -49,7 +93,6 @@ const Munkak = () => {
   }, []);
 
   const handleDetails = (jobId) => {
-    // Simán átirányítjuk a részletek oldalra, és beletesszük az URL-be az ID-t
     navigate(`/munka-reszletek/${jobId}`);
   };
 
@@ -69,7 +112,6 @@ const Munkak = () => {
   const filteredJobs = jobs.filter((job) => {
     const lowerSearch = searchTerm.toLowerCase();
     
-    // ITT A VARÁZSLAT: A backend miatt most már a job.ceg.cegnev is létezik!
     const safeTitle = job.munka_nev ? job.munka_nev.toLowerCase() : '';
     const safeCompany = (job.ceg?.cegnev || job.ceg?.Cegnev || 'Közösségi Partner').toLowerCase();
     const safeDesc = job.leiras ? job.leiras.toLowerCase() : '';
@@ -100,17 +142,29 @@ const Munkak = () => {
           </header>
 
           <section className="filter-section">
-            <label htmlFor="search">KERESÉS</label>
-            <div className="search-input-wrapper">
-              <span className="search-icon">🔍</span>
-              <input 
-                id="search"
-                type="text" 
-                placeholder="Kulcsszó, cég..." 
-                className="sidebar-input" 
-                value={searchTerm}
-                onChange={(e) => setSearchTerm(e.target.value)}
-              />
+            <label>Kategóriák</label>
+            <div className="category-checkboxes">
+              {[
+                "környezetvédelem", 
+                "állatvédelem", 
+                "szociális", 
+                "idősgondozás", 
+                "kulturális", 
+                "közművelődés", 
+                "oktatás", 
+                "sport", 
+                "egészségügyi", 
+                "katasztrófavédelem"
+              ].map(cat => (
+                <label key={cat} className="checkbox-label">
+                  <input 
+                    type="checkbox" 
+                    checked={selectedCategories.includes(cat)}
+                    onChange={() => handleCategoryChange(cat)}
+                  />
+                  <span>{cat.charAt(0).toUpperCase() + cat.slice(1)}</span>
+                </label>
+              ))}
             </div>
           </section>
 
@@ -128,23 +182,7 @@ const Munkak = () => {
               onChange={(e) => setHoursRange([1, parseInt(e.target.value)])}
             />
           </section>
-
-          <section className="filter-section">
-            <label>KATEGÓRIA</label>
-            <div className="category-checkboxes">
-              {["fizikai", "irodai", "szabadteri", "adminisztráció", "környezetvédelem", "idősgondozás", "szociális", "rendezvény", "állatvédelem", "marketing"].map(cat => (
-                <label key={cat} className="checkbox-label">
-                  <input 
-                    type="checkbox" 
-                    checked={selectedCategories.includes(cat)}
-                    onChange={() => handleCategoryChange(cat)}
-                  />
-                  {cat.charAt(0).toUpperCase() + cat.slice(1)} munka
-                </label>
-              ))}
-            </div>
-          </section>
-
+         
           <section className="filter-section">
             <label htmlFor="location">HELYSZÍN</label>
             <div className="location-input-wrapper">
@@ -182,11 +220,12 @@ const Munkak = () => {
               </button>
             )}
             
+            {/* ITT VOLT A HIBA: A legvégén hiányzott egy ) zárójel! */}
             {selectedCategories.map(cat => (
               <button key={cat} className="filter-tag-btn removable" onClick={() => handleCategoryChange(cat)}>
                 {cat.charAt(0).toUpperCase() + cat.slice(1)} ✕
               </button>
-            ))}
+            ))} 
             
             {(selectedCategories.length > 0 || locationSearch || searchTerm !== '' || hoursRange[1] < 50) && (
               <button className="filter-tag-btn text-link" onClick={clearFilters}>Szűrők törlése</button>
@@ -205,7 +244,9 @@ const Munkak = () => {
                 <div key={job.munka_id} className="munka-card-animation-wrapper">
                 <div  className="munka-card">
                   <div className="card-image-wrapper">
-                    <img src="https://www.hbsz.edu.hu/_next/image?url=https%3A%2F%2Fvas-horvath.cms.intezmeny.edir.hu%2Fuploads%2FRK_3b62a11035.jpg&w=128&q=75" alt={job.munka_nev} className="card-image" />
+                    {/* ÚJ: AZ OKOS KÉP BEILLESZTÉSE (Ha van saját képe, azt használja, ha nem, a kategóriásat) */}
+                    <img src={job.kepUrl || getDefaultImage(job.kategoria)} alt={job.munka_nev} className="card-image" />
+                    
                     <div className="card-badge card-badge-hours">
                       ⏱️ {job.oraszam} óra
                     </div>
@@ -220,7 +261,6 @@ const Munkak = () => {
                     <span className="munka-category-badge">{job.kategoria || 'Általános'}</span>
                     <h3 className="munka-title">{job.munka_nev}</h3>
                     
-                    {/* A BEHÚZOTT CÉGNÉV KIÍRÁSA */}
                     <p className="munka-company">{job.ceg?.cegnev || job.ceg?.Cegnev || 'Közösségi Partner'}</p>
                     
                     <p className="munka-description">{job.leiras}</p>

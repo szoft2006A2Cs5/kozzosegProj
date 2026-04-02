@@ -2,21 +2,34 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 import DynamicNavbar from '../Other/DynamicNavbar';
-import '../Cég/CompanyDashboard.css'; // A kártya dizájn (hover) miatt kell
+import '../Cég/CompanyDashboard.css'; 
 import './UjHirdetes.css';
 
 export default function UjHirdetes() {
   const navigate = useNavigate();
   const [loading, setLoading] = useState(false);
 
-  // --- AZ ÚJ ADATBÁZISODHOZ IGAZÍTOTT STATE ---
+  // --- HIVATALOS IKSZ KATEGÓRIÁK TÖMBJE ---
+  const categories = [
+    { id: 'környezetvédelem', label: 'Környezetvédelem', icon: '🌳' },
+    { id: 'állatvédelem', label: 'Állatvédelem', icon: '🐾' },
+    { id: 'szociális', label: 'Szociális', icon: '🤝' },
+    { id: 'idősgondozás', label: 'Idősgondozás', icon: '👵' },
+    { id: 'kulturális', label: 'Kulturális', icon: '🏛️' },
+    { id: 'közművelődés', label: 'Közművelődés', icon: '🎭' },
+    { id: 'oktatás', label: 'Oktatás', icon: '🎓' },
+    { id: 'sport', label: 'Sport', icon: '⚽' },
+    { id: 'egészségügyi', label: 'Egészségügyi', icon: '🏥' },
+    { id: 'katasztrófavédelem', label: 'Katasztrófavédelem', icon: '🚒' }
+  ];
+
   const [jobData, setJobData] = useState({
     munka_nev: '',  
     cim: '',
     idopont: '',
     letszam: '',    
     oraszam: '',
-    kategoria: 'irodai',
+    kategoria: 'környezetvédelem', // Alapértelmezetten az első van kiválasztva
     leiras: ''
   });
 
@@ -67,13 +80,9 @@ export default function UjHirdetes() {
     <div className="company-dashboard-page">
       <DynamicNavbar />
       
-      {/* Középre igazítjuk a teljes dobozt */}
       <div className="company-dashboard-container" style={{ justifyContent: 'center' }}>
-        
-        {/* Itt hívjuk meg a tiszta wrappert, ami megoldja a görgetősáv hibát */}
         <div className="uj-hirdetes-wrapper">
           
-          {/* 1. ANIMÁCIÓ: A fejléc csúszik be először */}
           <div className="uj-anim-1">
             <header className="main-header" style={{ display: 'flex', alignItems: 'center', gap: '20px', marginBottom: '30px' }}>
               <button type="button" className="back-btn" onClick={() => navigate('/ceg-profil')}>← Vissza</button>
@@ -84,7 +93,6 @@ export default function UjHirdetes() {
             </header>
           </div>
 
-          {/* 2. ANIMÁCIÓ: Utána beúszik a kártya a mezőkkel */}
           <div className="uj-anim-2">
             <div className="edit-profile-card hover-card">
               <form className="edit-form" onSubmit={handleSubmit}>
@@ -94,7 +102,7 @@ export default function UjHirdetes() {
                   <input 
                     type="text" name="munka_nev" required 
                     value={jobData.munka_nev} onChange={handleInputChange} 
-                    placeholder="pl. Raktározás, Kerti munka..." 
+                    placeholder="pl. Szemétszedés a parkban, Idősek segítése..." 
                   />
                 </div>
 
@@ -143,21 +151,23 @@ export default function UjHirdetes() {
                   </div>
                 </div>
 
+                {/* ÚJ KATEGÓRIA VÁLASZTÓ GRID */}
                 <div className="input-group">
-                  <label>Kategória *</label>
+                  <label>Kategória (Válassz egyet) *</label>
                   <div className="radio-group-container">
-                    <label className={`radio-card ${jobData.kategoria === 'fizikai' ? 'selected' : ''}`}>
-                      <input type="radio" name="kategoria" value="fizikai" checked={jobData.kategoria === 'fizikai'} onChange={handleInputChange} />
-                      📦 Fizikai munka
-                    </label>
-                    <label className={`radio-card ${jobData.kategoria === 'irodai' ? 'selected' : ''}`}>
-                      <input type="radio" name="kategoria" value="irodai" checked={jobData.kategoria === 'irodai'} onChange={handleInputChange} />
-                      💻 Irodai munka
-                    </label>
-                    <label className={`radio-card ${jobData.kategoria === 'szabadteri' ? 'selected' : ''}`}>
-                      <input type="radio" name="kategoria" value="szabadteri" checked={jobData.kategoria === 'szabadteri'} onChange={handleInputChange} />
-                      🌳 Szabadtéri
-                    </label>
+                    {categories.map(cat => (
+                      <label key={cat.id} className={`radio-card ${jobData.kategoria === cat.id ? 'selected' : ''}`}>
+                        <input 
+                          type="radio" 
+                          name="kategoria" 
+                          value={cat.id} 
+                          checked={jobData.kategoria === cat.id} 
+                          onChange={handleInputChange} 
+                        />
+                        <span className="radio-icon">{cat.icon}</span>
+                        <span className="radio-text">{cat.label}</span>
+                      </label>
+                    ))}
                   </div>
                 </div>
 
